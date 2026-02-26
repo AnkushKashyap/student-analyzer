@@ -1,0 +1,26 @@
+#a{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 20px;
+    margin-top: 300px;
+    size: 20px;
+    padding: 50px;
+}
+
+#b{
+    font-size: 30px;
+    border-radius: 5px;
+    margin: 30px;
+}
+
+#r{
+    color: red;
+    
+}
+
+#g{
+    color: green;
+}
